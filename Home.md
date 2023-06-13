@@ -1,2 +1,5 @@
 Welcome to the OpenDeepSpace.Autofacastle wiki!
 
+OpenDeepSpace.NetCore.Autofacastle是在OpenDeepSpace.Autofacastle基础上演化的支持netcore的版本
+故该Wiki部分也适用于OpenDeepSpace.Autofacastle 支持netstandard版
+
